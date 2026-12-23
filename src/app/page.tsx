@@ -216,6 +216,30 @@ useEffect(() => {
     </div>
   </div>
 
+  {/* Mobile quick-access buttons */}
+  <div className="grid grid-cols-2 gap-3 px-5 pb-4">
+    <a
+      href="/webcam"
+      className="flex items-center justify-center gap-2 rounded-full bg-[#2f4864] px-4 py-3 text-sm font-semibold text-white shadow-sm"
+    >
+      <svg aria-hidden="true" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round">
+        <rect x="3" y="5" width="13" height="14" rx="2" />
+        <path d="m16 10 5-3v10l-5-3" />
+      </svg>
+      Webcam
+    </a>
+
+    <a
+      href="/donate"
+      className="flex items-center justify-center gap-2 rounded-full bg-[#2f4864] px-4 py-3 text-sm font-semibold text-white shadow-sm"
+    >
+      <svg aria-hidden="true" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round">
+        <path d="M20.8 4.6a5.5 5.5 0 0 0-7.8 0L12 5.7l-1.1-1.1a5.5 5.5 0 0 0-7.8 7.8L12 21l8.8-8.6a5.5 5.5 0 0 0 0-7.8Z" />
+      </svg>
+      Donate
+    </a>
+  </div>
+
 <div className="relative h-[250px] overflow-hidden">
   {heroImages.map((image, index) => (
     <div key={image.name} className={`hero-slide hero-slide-${index + 1}`}>
